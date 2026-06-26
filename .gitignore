@@ -1,0 +1,22 @@
+## Archivos de compilación y salida de .NET
+[Bb]in/
+[Oo]bj/
+
+## Archivos de configuración de Visual Studio
+.vs/
+.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Bases de datos locales generadas por Entity Framework / SQL Server
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+
+## Archivos de configuración con contraseñas o credenciales
+appsettings.Development.json
+appsettings.Local.json
